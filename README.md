@@ -39,7 +39,7 @@ me = Hady()
 | | Project | What it does | Stack |
 |---|---|---|---|
 | ⚡ | [Household Energy Consumption Prediction](https://github.com/HYousef07/Household_Energy_Consumption_Prediction) | Predicts household energy use, with a GUI so anyone can try it | Python · scikit-learn · Pandas |
-| 💳 | [Credit Card Default Predictor](https://github.com/HYousef07/credit_card_default_predictor) | Flags customers likely to default on their next payment | Python · scikit-learn · Jupyter |
+| 💳 | [Credit Card Default Predictor](https://github.com/HYousef07/credit_card_default_predictor) | Prepares 30k real bank records to predict who'll miss their next payment: EDA, PCA, feature selection | Python · scikit-learn · Jupyter |
 | 🧴 | [PerfumeHub](https://github.com/HYousef07/perfumehub) *(WIP)* | A full-stack perfume shop built with a teammate: auth, search and Stripe checkout | Django · Stripe |
 
 ---
